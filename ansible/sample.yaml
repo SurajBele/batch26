@@ -1,9 +1,14 @@
 - name: my 1st playbook
   hosts: all
+  vars:
+    animal: "Tiger"
   tasks:
     - name: Print a message
       debug:
         msg: "Hello, Ansible!"
     - name: print animal name
       debug:
-        msg: "Tiger"
+        msg: "{{ animal }}"
+    - name: print animal name
+      debug:
+        msg: "{{ animal }}"
