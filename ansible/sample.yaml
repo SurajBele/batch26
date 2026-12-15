@@ -4,8 +4,8 @@
   #   animal: "Tiger"
   # vars_files:
   #   - var.txt
-  prompt:
-    - name: Enter your value
+  vars_prompt:
+    - name: animal
       prompt: "Please enter your animal name"
       
   tasks:
