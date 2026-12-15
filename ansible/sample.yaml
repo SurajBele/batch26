@@ -6,13 +6,13 @@
     - name: Print a message
       debug:
         msg: "Hello, Ansible!"
-    - name: print animal name
+    - name: print animal1 name
       debug:
         msg: "{{ animal }}"
-    - name: print animal name
+    - name: print animal2 name
       debug:
         msg: "{{ animal }}"
-    - name: print animal name
+    - name: print animal3 name
       debug:
         msg: "{{ animal }}"
       vars:
