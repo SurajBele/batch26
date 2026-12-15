@@ -1,9 +1,9 @@
 - name: my 1st playbook
   hosts: all
-  vars:
-    animal: "Tiger"
-  vars_files:
-    - var.txt
+  # vars:
+  #   animal: "Tiger"
+  # vars_files:
+  #   - var.txt
   prompt:
     - name: Enter your value
       prompt: "Please enter your animal name"
