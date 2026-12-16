@@ -1,0 +1,11 @@
+- name: playbook for installations
+  hosts: all
+  tasks:
+    - name: install httpd
+      apt:
+        name: apache2
+        state: present
+    - name: install wget
+      apt:
+        name: wget
+        state: latest
