@@ -6,11 +6,9 @@
       yum:
         name: httpd
         state: present
+      when: ansible_os_family == "RedHat"
     - name: install apache2
       apt:
         name: apache2
         state: present
-    - name: install wget
-      apt:
-        name: wget
-        state: latest
+      when: ansible_os_family == "Debian"
