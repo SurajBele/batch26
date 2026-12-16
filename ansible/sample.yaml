@@ -24,3 +24,10 @@
         msg: "{{ animal }}"
       vars:
         animal: "Lion"
+        
+    - name: register values of command
+      shell: "hostname"
+      register: data
+    - name: print registered data
+      debug:
+        msg: "{{ data }}"
