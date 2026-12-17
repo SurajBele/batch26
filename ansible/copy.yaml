@@ -13,6 +13,7 @@
 
     - name: add multiple line in file
       blockinfile:
+        marker: "<!-- {mark} ANSIBLE MANAGED BLOCK -->"
         path: /var/www/html/index.html
         block: |
           <h1>Hello This is a new block using blockinfile module </h1>
