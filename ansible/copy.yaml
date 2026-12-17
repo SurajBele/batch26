@@ -1,0 +1,13 @@
+- name: host webpage
+  hosts: all
+  tasks: 
+    - name: copy webpage to apache2
+      copy:
+        src: index.html
+        dest: /var/www/html/index.html
+    - name: start apache2 service
+      systemd:
+        name: apache2
+        state: restarted
+        enabled: yes
+      when: ansible_os_family == "Debian"
