@@ -6,10 +6,15 @@
       copy:
         src: index.html
         dest: /var/www/html/index.html
+      tags:
+        - copytask
     - name: add lines in index.html
       lineinfile:
         path: /var/www/html/index.html
         line: "<h1>Hello This is a new line using lineinfile module </h1>"
+      tags: 
+       - lineinfile
+         
 
     - name: add multiple line in file
       blockinfile:
@@ -19,6 +24,9 @@
           <h1>Hello This is a new block using blockinfile module </h1>
           <h1>Hello this is line 2 </h1>
           <h1>Hello this is line 3 </h1>
+        tags:
+          - blockinfile
+          
     - name: start apache2 service
       systemd:
         name: apache2
