@@ -11,6 +11,13 @@
         path: /var/www/html/index.html
         line: "<h1>Hello This is a new line using lineinfile module </h1>"
 
+    - name: add multiple line in file
+      blockinfile:
+        path: /var/www/html/index.html
+        block: |
+          <h1>Hello This is a new block using blockinfile module </h1>
+          <h1>Hello this is line 2 </h1>
+          <h1>Hello this is line 3 </h1>
     - name: start apache2 service
       systemd:
         name: apache2
