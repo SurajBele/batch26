@@ -8,7 +8,7 @@
         dest: /var/www/html/index.html
       tags:
         - copytask
-    - name: add lines in index.html
+    - name: add lines in sample.txt
       lineinfile:
         path: /opt/sample.txt
         create: yes

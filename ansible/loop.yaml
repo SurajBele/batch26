@@ -1,0 +1,27 @@
+- name: install multiple packages 
+  hosts: all
+  tasks:
+    - name: print multiple data
+      debug:
+        msg: {{ item }}
+      loop: 
+        - Hello
+        - who
+        - are
+        - you
+    - name: install multiple packages
+      package:
+        name: {{ item }}
+        state: present
+      loop: 
+        - apache2
+        - wget
+        - vim
+        - curl
+    - name: execute commands
+      shell:
+        cmd: {{ item }}
+      loop: 
+        - pwd
+        - hostname
+        - cat /opt/sample.txt
