@@ -1,0 +1,4 @@
+- name: calling webserver role
+  hosts: all
+  roles:
+   - role: webserver
