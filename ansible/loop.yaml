@@ -3,7 +3,7 @@
   tasks:
     - name: print multiple data
       debug:
-        msg: {{ item }}
+        msg: "{{ item }}"
       loop: 
         - Hello
         - who
@@ -11,7 +11,7 @@
         - you
     - name: install multiple packages
       package:
-        name: {{ item }}
+        name: "{{ item }}"
         state: present
       loop: 
         - apache2
@@ -20,7 +20,7 @@
         - curl
     - name: execute commands
       shell:
-        cmd: {{ item }}
+        cmd: "{{ item }}"
       loop: 
         - pwd
         - hostname
