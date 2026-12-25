@@ -12,6 +12,6 @@ RUN tar -xzf apache-tomcat-9.0.125.tar.gz && \
     rm apache-tomcat-9.0.125.tar.gz
 
 EXPOSE 80
-VOLUME [ "/opt/data" ]
+VOLUME [ "/var/www/html/" ]
 
 CMD [ "apache2ctl", "-D", "FOREGROUND" ]
