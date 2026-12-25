@@ -8,7 +8,7 @@ ENV department=devops
 COPY --chmod=644 index.html /var/www/html/index.html
 
 WORKDIR /opt/
-ADD https://dlcdn.apache.org/tomcat/tomcat-9/${TOMCAT_VERSION}/bin/apache-tomcat-${TOMCAT_VERSION}/.tar.gz /opt/
+ADD https://dlcdn.apache.org/tomcat/tomcat-9/v${TOMCAT_VERSION}/bin/apache-tomcat-${TOMCAT_VERSION}/.tar.gz /opt/
 RUN tar -xzf apache-tomcat-${TOMCAT_VERSION}.tar.gz && \
     rm apache-tomcat-${TOMCAT_VERSION}.tar.gz
 
