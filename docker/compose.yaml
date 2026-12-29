@@ -1,0 +1,21 @@
+services:
+  webserver:
+    image: surajbele/batch26:apche2-v1
+    ports:
+      - 80:80
+    volumes:
+      - /var/www/html/
+  tomcat-server:
+    image: surajbele/batch26:tomcat-multistage
+    ports:
+      - 8080:8080
+    volumes:
+      - /data
+    environment:
+      department: operation
+  database-server:
+    image: mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: admin123
+    ports:
+      - 3306:3306
