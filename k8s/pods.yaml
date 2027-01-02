@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: webserver
+  labels:
+    app: webserver
+spec:
+  containers:
+  - name: apache2
+    image: surajbele/batch26:apche2-v1
+    ports:
+      - containerPort: 80

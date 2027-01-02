@@ -1,6 +1,7 @@
 services:
   webserver:
     image: surajbele/batch26:apche2-v1
+    network_mode: mywork
     ports:
       - 80:80
     volumes:
